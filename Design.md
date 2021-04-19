@@ -15,6 +15,7 @@
 - Pastel Aesthetic for the Cloud Level. Soft, fairly peaceful and quiet, not too much flora/fauna but still some visible.
 - Vendor stall, a pop-up stall so the Vendor can move between levels freely. Something fancy maybe to match the character design, but still a mess. Maybe like Howl's room from Howl's moving castle. 2D popup style like Undertale's stores but with an overworld Stall model.
 ![](https://i.ytimg.com/vi/C1Z0a2Tdfwc/hqdefault.jpg)
+
 **Assets needed:**
 - Bridges
 - Vendor's Stall/Shop
