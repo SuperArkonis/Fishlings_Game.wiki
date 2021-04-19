@@ -13,7 +13,7 @@
 
 **Environment Assets:**
 - Pastel Aesthetic for the Cloud Level. Soft, fairly peaceful and quiet, not too much flora/fauna but still some visible.
-- Vendor stall, a pop-up stall so the Vendor can move between levels freely. Something fancy maybe to match the character design, but still a mess. Maybe like Howl's room from Howl's moving castle. 2D popup style like Undertale's stores but with an overworld Stall model.
+- Vendor stall, a pop-up stall so the Vendor can move between levels freely. Something fancy to match the character design, but still a mess. 2D popup style like Undertale's stores but with an overworld Stall model.
 
 ![](https://i.ytimg.com/vi/C1Z0a2Tdfwc/hqdefault.jpg)
 
@@ -24,8 +24,8 @@
 - Fish (2D assets, but 3D models will be simple shadows)
 
 **Character Designs:**
-- Main Character: 
-- Vendor:
+- Main Character: The main character is a small, cutesy and happy-go-lucky kind of character and dedicated to spend the day fishing.
+- Vendor: 
 
 **Props:**
 - Fishing Rods: Simple, pastel, something like a kid's toy fishing rod.
