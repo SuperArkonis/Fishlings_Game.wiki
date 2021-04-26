@@ -20,7 +20,7 @@
 **Environment Assets:**
 - We will need to focus on the Cloud Level for this semester.
 - Pastel Aesthetic for the Cloud Level. Soft, fairly peaceful and quiet, not too much flora/fauna but still some visible. In need of set pieces, such as trees, fences, bushes, bridges, etc.
-- Vendor stall: A pop-up stall so the Vendor can move between levels freely. Something fancy to match the character design, but still a mess. 2D popup style like Undertale's stores but with an overworld Stall model.
+- Vendor stall: A pop-up stall so the Vendor can move between levels freely. Something fancy to match the character design and also the aesthetic of the game. 2D popup style like Undertale's stores but with an overworld Stall model.
 - Ship: In need of a ship design and model. Aesthetic is cutesy, pikmin-style.
 - Boundaries: Trees and fences blocking off the upper end of the map, whereas the lower end of the map shows the edge of the cloud level, drifting off to show the sky underneath.
 - Basic Fish-shaped shadows to show in the water.
