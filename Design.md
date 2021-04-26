@@ -11,7 +11,7 @@
 
 **Character Designs:**
 - Main Character: The main character is a small, cutesy and happy-go-lucky kind of character and dedicated to spend the day fishing.
-- Vendor: Tall, flamboyant, think Mettaton from Undertale but...less. Banters with the main character but at the same time is willing to help out whenever needed.
+- Vendor: Tall, flamboyant, think Mettaton from Undertale but toned down a fair bit. Banters with the main character but at the same time is willing to help out whenever needed.
 
 **Prop Designs:**
 - Fishing Rods: Simple, pastel, something like a kid's toy fishing rod. Make sure to match the aesthetic of the game, mainly focusing on the Cloud Level.
