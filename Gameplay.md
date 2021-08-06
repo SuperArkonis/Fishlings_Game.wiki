@@ -1,6 +1,6 @@
-><(o>====================<o)><
+><(o>=====================<o)><
 **GAMEPLAY - START**
-><(o>====================<o)><
+><(o>=====================<o)><
 
 * When near a body of water, the player will be prompted to cast.
 
@@ -11,18 +11,18 @@
 * When fish bites, exclamation(!) prompts player to hook the fish in. 
 
 
-==================<*)><
+><(o>=====================<o)><
 **GAMEPLAY - HUD**
-==================<*)><
+><(o>=====================<o)><
 
 * Gameplay UI/HUD will appear, overlay portion of the screen. Movement will be locked, WASD as additional input in GAMEPLAY.
 
 * HUD is made of 4 parts; Tension, Distance, Fish Position UI (FPU), and Timing Prompt Reticle (TPR)
 
 
-==================<*)><
+><(o>=====================<o)><
 **GAMEPLAY - MECHANICS**
-==================<*)><
+><(o>=====================<o)><
 
 * Fish Icon appears on FPU & moves around. Player will use mouse reticle to target the fish.
 
@@ -32,14 +32,23 @@
 
 * Bright rings that shrink towards the TPR will indicate timing. If button is pressed outside sweet spot, it will add to Tension instead.
 
-* When Distance is depleted, fish will be reeled. If Tension fills, the fish is lost.
+* When Distance is depleted, fish will be reeled, put into inventory.. If Tension fills, the fish is lost.
 
-* Players may choose use caught fish as bait to attract larger fish more easily. [Optional]
+*Players may choose use caught fish as bait to attract larger fish more easily. [Optional]
 
 
-==================<*)><
+><(o>=====================<o)><
 **GAMEPLAY - SHOP**
-==================<*)><
+><(o>=====================<o)><
 
 - Fish can be added to INTERGALATIC FISH SURVEY QUOTA to unlock next areas. Larger fish and rare specimen give more points.
 - Fish may also be harvested for space scales to buy better bait or purchase better rods.
+
+Things to buy at the shop (WIP)
+- Bait 1
+- Bait 2
+- Bait 3
+- Improved Rod 1
+- Improved Rod 2
+- Fisherman's Space Waders (allow wading a short distance past shore; reduce distance by 20%)
+
