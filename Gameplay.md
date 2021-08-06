@@ -28,13 +28,13 @@
 
 * The **FPU** mouse reticle will have _3 layers_. When _Fish (S)_ is hooked, all 3 layers are present, easier to target fish. _Fish (S)_ has all 3 layers, _Fish (M)_ only has 2, and _Fish (L)_ has only 1.
 
-* While the FPU mouse reticle is on the fish, players will use WASD and press the appropriate button prompted on the TPR on reel fish & decrease Distance.
+* While the **FPU** _mouse reticle_ is on the fish, players will use _WASD_ and press the appropriate button prompted on the **TPR** on reel fish & decrease Distance.
 
-* Bright rings that shrink towards the TPR will indicate timing. If button is pressed outside sweet spot, it will add to Tension instead.
+* _Bright rings_ that shrink towards the TPR will indicate timing. If button is pressed outside sweet spot, it will add to Tension instead.
 
-* When Distance is depleted, fish will be reeled, put into inventory.. If Tension fills, the fish is lost.
+* When Distance is depleted, fish will be reeled, put into inventory. If Tension fills, the fish is lost.
 
-*Players may choose use caught fish as bait to attract larger fish more easily. [Optional]
+* Players may choose use caught fish as bait to attract larger fish more easily. [Optional]
 
 
 ><(o>=====================<o)><
