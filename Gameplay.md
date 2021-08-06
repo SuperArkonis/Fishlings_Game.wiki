@@ -26,7 +26,7 @@
 
 * _Fish Icon_ appears on **FPU** & moves around. Player will use _mouse reticle_ to target the fish.
 
-* The **FPU** mouse reticle will have 3 layers. When fish S is hooked, all 3 layers are present, easier to target fish. Fish S has all 3 layers, fish M only has 2, and Fish L has only 1.
+* The **FPU** mouse reticle will have _3 layers_. When _Fish (S)_ is hooked, all 3 layers are present, easier to target fish. _Fish (S)_ has all 3 layers, _Fish (M)_ only has 2, and _Fish (L)_ has only 1.
 
 * While the FPU mouse reticle is on the fish, players will use WASD and press the appropriate button prompted on the TPR on reel fish & decrease Distance.
 
