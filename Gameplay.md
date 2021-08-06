@@ -4,29 +4,29 @@
 
 * When near a body of water, the player will be prompted to cast.
 
-* The player chooses the cast point along the body of water. If too close to fish, they will scatter, and return 20-35 seconds later.
+* The player chooses the cast point along the body of water. If too close to fish, they will scatter, and return **10-20 seconds** later.
 
-* Different bait will attract certain fish automatically (levels of bait or bait for each area). If lure system is implemented, button press to attract fish may be tied to BGM rhythm.
+* Different bait will attract certain fish automatically (levels of bait or bait for each area). [_Optional_ - If lure system is implemented, button press to attract fish may be tied to BGM rhythm.]
 
-* When fish bites, exclamation(!) prompts player to hook the fish in. 
+* When fish bites, exclamation(**!**) prompts player to hook the fish in. 
 
 
 ><(o>=====================<o)><
 **GAMEPLAY - HUD**
 ><(o>=====================<o)><
 
-* Gameplay UI/HUD will appear, overlay portion of the screen. Movement will be locked, WASD as additional input in GAMEPLAY.
+* Gameplay UI/HUD will appear, overlay portion of the screen. Movement will be locked, _WASD_ as additional input in GAMEPLAY.
 
-* HUD is made of 4 parts; Tension, Distance, Fish Position UI (FPU), and Timing Prompt Reticle (TPR)
+* HUD is made of 4 parts; **Tension**, **Distance**, **Fish Position UI** (**FPU**), and **Timing Prompt Reticle** (**TPR**)
 
 
 ><(o>=====================<o)><
 **GAMEPLAY - MECHANICS**
 ><(o>=====================<o)><
 
-* Fish Icon appears on FPU & moves around. Player will use mouse reticle to target the fish.
+* _Fish Icon_ appears on **FPU** & moves around. Player will use _mouse reticle_ to target the fish.
 
-* The FPU mouse reticle will have 3 layers. When fish S is hooked, all 3 layers are present, easier to target fish. Fish S has all 3 layers, fish M only has 2, and Fish L has only 1.
+* The **FPU** mouse reticle will have 3 layers. When fish S is hooked, all 3 layers are present, easier to target fish. Fish S has all 3 layers, fish M only has 2, and Fish L has only 1.
 
 * While the FPU mouse reticle is on the fish, players will use WASD and press the appropriate button prompted on the TPR on reel fish & decrease Distance.
 
