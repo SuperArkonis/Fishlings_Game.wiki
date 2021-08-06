@@ -1,4 +1,6 @@
-**START**
+==================<*)><
+**GAMEPLAY - START**
+==================<*)><
 
 * When near a body of water, the player will be prompted to cast.
 
@@ -10,8 +12,8 @@
 
 
 ==================<*)><
-
-**HUD**
+**GAMEPLAY - HUD**
+==================<*)><
 
 * Gameplay UI/HUD will appear, overlay portion of the screen. Movement will be locked, WASD as additional input in GAMEPLAY.
 
@@ -19,8 +21,8 @@
 
 
 ==================<*)><
-
-**GAMEPLAY**
+**GAMEPLAY - MECHANICS**
+==================<*)><
 
 * Fish Icon appears on FPU & moves around. Player will use mouse reticle to target the fish.
 
@@ -36,8 +38,8 @@
 
 
 ==================<*)><
-
-SHOP
+**GAMEPLAY - SHOP**
+==================<*)><
 
 - Fish can be added to INTERGALATIC FISH SURVEY QUOTA to unlock next areas. Larger fish and rare specimen give more points.
 - Fish may also be harvested for space scales to buy better bait or purchase better rods.
