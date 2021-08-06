@@ -1,6 +1,6 @@
-><(o>==================<o)><
+><(o>====================<o)><
 **GAMEPLAY - START**
-><(o>==================<o)><
+><(o>====================<o)><
 
 * When near a body of water, the player will be prompted to cast.
 
