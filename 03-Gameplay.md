@@ -1,8 +1,15 @@
 ><(o>=====================<o)><
+**GAMEPLAY - PREP**
+><(o>=====================<o)><
+
+* Players start the game and enter the environment. Players start with no bait and must use a shovel to dig up some space worms (basic bait) to start fishing.
+
+
+><(o>=====================<o)><
 **GAMEPLAY - START**
 ><(o>=====================<o)><
 
-* When near a body of water, the player will be prompted to cast.
+* When near a body of water, the player will be prompted choose bait and to cast.
 
 * The player chooses the cast point along the body of water. If too close to fish, they will scatter, and return **10-20 seconds** later.
 
